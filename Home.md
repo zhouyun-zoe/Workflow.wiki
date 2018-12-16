@@ -13,6 +13,7 @@ Table of Contents
 + [Production Services that work with CITA](#Production-services-that-work-with-CITA)
 + [Contributing to the CITA Project](#contributing-to-the-CITA-project)
 + [Release Plan](#release-Plan)
++ [Component Maintainer](#component-maintainer)
 
 ## Getting started with CITA
    - [Getting Started](https://docs.nervos.org/cita/#/chain/getting_started) will help you learn how to build a simple blockchain with four nodes and get familiarize with basic node operation command.
