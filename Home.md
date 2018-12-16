@@ -19,14 +19,14 @@ Table of Contents
 
 ## Customize your own blockchain with CITA
 
-[Chain configuration] will introduce the detailed configurable items of the chain and through a specific operation example, demonstrate how to customize the chain before starting it.
+[Chain configuration](https://docs.nervos.org/cita/#/configuration/chain_config) will introduce the detailed configurable items of the chain and through a specific operation example, demonstrate how to customize the chain before starting it.
 
 ## Develop Dapp on CITA
    - We provide a [detailed guide](https://docs.nervos.org/nervos-appchain-docs/#/quick-start/build-dapp).
    - Additionally, there are some [demo Dapps](https://github.com/cryptape/dapp-demos).
   
 ## Learn more about CITA
-   - A variety of features and rich system functionality can be referred to our official documentation.
+   - A variety of features and rich system functionality can be referred to our [official documentation](https://docs.nervos.org/cita/#/).
    - Other Resources (paper, podcast, videos)
      * what is permissioned blockchain and what is public permissioned blockchain?
        * [未来是公有链会成功还是联盟链会成功](https://www.jianshu.com/p/db019fbb14b7)
@@ -132,4 +132,29 @@ Feature releases will be a minor release by default (i.e. we will only bump up t
 * We break compatibility.
 * We do something totally amazing (Just a whisper, 2.0 is on the way ) and decide to release as a new major version milestone.
 In those cases, we will bump the major revision digit.
+
+### Component maintainer
+
+What is a maintainer?
+
+All the committers own the CITA code base and should be committed to making it all as good as possible. But we want to ensure that major areas have at least one person (and preferably two) who act as the defacto owners for each logical subsystem. The responsibilities of a maintainer are the following:
+* Review code contributions that effect your area as promptly as possible
+* Provide the final word on API design for this system
+* Act as the point-of-contact for questions from users and other committers that relate to this system
+* Have a hygene-related roadmap of items to help make this area of the code base shiny and beautiful. This includes the following:
+  * Code quality: prettiness, readability, etc
+  * Documentation
+  * Test coverage and test quality
+* Help triage bugs related to your area of expertise
+
+**Component Maintainers**
+
+| Component | Mantainer | Notes |
+| :------| ------: | :------: |
+| Chain |  |  |
+| Consensus |  |  |
+| Network |  |  |
+| Executor |  |  |
+| Auth |  |  |
+| RPC |  |  |
 
