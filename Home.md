@@ -76,7 +76,7 @@ That is, Github issue and CIP are used to describe what should be fixed or chang
     * Do not create a new issue if creating a change to address an existing issue in GitHub; add to the existing discussion  and work instead.
     * To avoid conflicts, assign the issue to yourself if you plan to work on it.
     * Look for existing pull requests that are linked from the issue, to understand if someone is already working on it.
-  * If the change is new, then it usually needs a new issue. However,sometimes，trivial changes, do not require a GitHub issue. Example: "Fix typos in getting started doc"
+  * If the change is new, then it usually needs a new issue. However,sometimes，trivial changes, do not require a GitHub issue. Example: "Fix typos in getting started doc".
   * If required, create a new issue (below shows some critical fields to fill-in, a more detailed guidance can be found [here](https://github.com/cryptape/cita/blob/develop/CONTRIBUTING.md):
     * Provide a descriptive Title. 
     * Write a detailed Description. For bug reports, this should ideally include a short reproduction of the problem. For new features, it may include a design document (or a CITA Improvement Proposal if it's a major change).
