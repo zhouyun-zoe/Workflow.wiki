@@ -142,7 +142,7 @@ All the committers own the CITA code base and should be committed to making it a
 * Review code contributions that effect your area as promptly as possible
 * Provide the final word on API design for this system
 * Act as the point-of-contact for questions from users and other committers that relate to this system
-* Have a hygene-related roadmap of items to help make this area of the code base shiny and beautiful. This includes the following:
+* Have a roadmap of items to help make this area of the code base shiny and beautiful. This includes the following:
   * Code quality: prettiness, readability, etc
   * Documentation
   * Test coverage and test quality
