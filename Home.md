@@ -134,7 +134,7 @@ Feature releases will be a minor release by default (i.e. we will only bump up t
 * We do something totally amazing (Just a whisper, 2.0 is on the way ) and decide to release as a new major version milestone.
 In those cases, we will bump the major revision digit.
 
-### Component maintainer
+## Component maintainer
 
 What is a maintainer?
 
