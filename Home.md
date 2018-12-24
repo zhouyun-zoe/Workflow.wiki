@@ -54,13 +54,11 @@ Table of Contents
      * [JavaScript](https://github.com/cryptape/nervos.js)
 
 ## The CITA Community
-## Production Services that work with CITA
+
 ## Contributing to the CITA Project
 Read [contributing.md](https://github.com/cryptape/cita/blob/develop/CONTRIBUTING.md) for the first.
 
 Please keep in mind nor is code the only way to contribute to the project, we strongly value documentation and gladly accept improvements to the documentation.
-
-### Overview
 
 Generally, CITA uses:
 
@@ -71,39 +69,8 @@ Generally, CITA uses:
 
 That is, Github issue and CIP are used to describe what should be fixed or changed, and high-level approaches, and pull requests describe how to implement that change in the project's source code.
 
-* Github Issue
-
-  * Find the existing CITA issue that the change pertains to.
-    * Do not create a new issue if creating a change to address an existing issue in GitHub; add to the existing discussion  and work instead.
-    * To avoid conflicts, assign the issue to yourself if you plan to work on it.
-    * Look for existing pull requests that are linked from the issue, to understand if someone is already working on it.
-  * If the change is new, then it usually needs a new issue. However,sometimes，trivial changes, do not require a GitHub issue. Example: "Fix typos in getting started doc".
-  * If required, create a new issue (below shows some critical fields to fill-in, a more detailed guidance can be found [here](https://github.com/cryptape/cita/blob/develop/CONTRIBUTING.md):
-    * Provide a descriptive Title. 
-    * Write a detailed Description. For bug reports, this should ideally include a short reproduction of the problem. For new features, it may include a design document (or a CITA Improvement Proposal if it's a major change).
-    * Set required fields: Type, Priority, and optionally Labels. 
-    * To avoid conflicts, assign the issue to yourself if you plan to work on it. Leave it unassigned otherwise.
-    * Do not include a patch file; pull requests are used to propose the actual change.
-  * If the change is a large change, consider inviting discussion on the issue at dev@cryptape.com first before proceeding to implement the change. Note that changes that modify CITA protocols will also require CIP (CITA Improvement Proposal) process.
-
-* Github Pull Request
-
-Follow the guidance in [Contributing.md](https://github.com/cryptape/cita/blob/develop/CONTRIBUTING.md)
-
-* The Review Process
-  * Lively, polite, rapid technical debate is encouraged from everyone in the community. The outcome may be a rejection of the entire change.
-  * Try to be responsive to the discussion rather than let days pass between replies.
-  * Please add a comment and "@" the reviewer in the PR if you have addressed reviewers' comments. Even though GitHub sends notifications when new commits are pushed, it is helpful to know that the PR is ready for review once again.
-  * Sometimes, other changes will be merged which conflict with your pull request's changes. The PR can't be merged until the conflict is resolved. 
-  * Add [skip ci] into your commit message when contributing docs.
-
-* Closing Your Pull Request
-  * If your pull request is ultimately rejected, please close it.
-  * If a pull request has gotten little or no attention, consider improving the description or the change itself and ping likely reviewers again after a few days. Consider proposing a change that's easier to include, like a smaller and/or less invasive change.
-  * If a pull request is closed because it is deemed not the right approach to resolve a issue, then leave the issue open. However if the review makes it clear that the issue identified in the issue is not going to be resolved by any pull request (not a problem, won't fix) then also resolve the issue.
-
-## Release Plan
-CITA adopted a time based release cadence.
+## Roadmap
+CITA adopted a time-based release cadence.
 
 ### Future Release Plan
 * v0.21 - Dec 2018
@@ -112,14 +79,14 @@ CITA adopted a time based release cadence.
 * v1.0 - Feb 2019
   * [Release Plan]()
   
-### Older Release
+### Past Release
 
 We release in [Github](https://github.com/cryptape/cita/releases).
 
-### Release Process
+### How to release？
 
 Check the whole [Release process](https://github.com/zhouyun-zoe/Workflow/blob/master/release%20process.md) for CITA. 
-In this process, developers and reviewers decide in advance what release they are aiming for with specific features, Users know when to expect their features. Enough time after feature development will let us test more, document more and resolve more bug issues. Generally, A quicker feedback cycle and users can benefit from features shipped quicker.
+In this process, developers and reviewers decide in advance what release they are aiming for with specific features, and users know when to expect their features. Enough time after feature development will let us test more, document more and resolve more bug issues. Generally, A quicker feedback cycle and users can benefit from features shipped quicker.
 
 #### Who Manages The Releases?
 As usual, a committer shall volunteer as release master(RM).
@@ -139,9 +106,9 @@ In those cases, we will bump the major revision digit.
 What is a maintainer?
 
 All the committers own the CITA code base and should be committed to making it all as good as possible. But we want to ensure that major areas have at least one person (and preferably two) who act as the defacto owners for each logical subsystem. The responsibilities of a maintainer are the following:
-* Review code contributions that effect your area as promptly as possible
+* Review code contributions that affect your area as promptly as possible
 * Provide the final word on API design for this system
-* Act as the point-of-contact for questions from users and other committers that relate to this system
+* Act as the point-of-contact for questions from users and other committees that relate to this system
 * Have a roadmap of items to help make this area of the code base shiny and beautiful. This includes the following:
   * Code quality: prettiness, readability, etc
   * Documentation
